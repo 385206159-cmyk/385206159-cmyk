@@ -1,16 +1,31 @@
-## Hi there 👋
+# 李宜晋
 
-<!--
-**385206159-cmyk/385206159-cmyk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+杭州的创业者，做中小企业获客和 AI 落地。公司「佑心宁容」，官网 [youxindev.cn](https://www.youxindev.cn)。
 
-Here are some ideas to get you started:
+我不太喜欢把 AI 讲成概念。更关心它能不能真的省掉一个人工、接住一条询盘、把一件事从头跑到尾。
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 现在在做
+
+- **工业 B2B 营销网站**：一个行业一套站，按真实搜索词做页面，做 SEO/GEO，让客户在百度和 AI 搜索里都能找到。
+- **AI 客服与小程序**：给中小企业做能接询盘、能回答常见问题的工具。
+- **AI 交付军团**：用多个 Agent 把建站、内容、视频、客服这些活拆开，做成可复用的流程。
+
+## 我在意的事
+
+- 先看结果，再看技术。能带来客户、能减少返工，才算有用。
+- 能本地跑的尽量本地跑，成本要算清楚。
+- 一次做对，后面能重复。不愿意每次从零开始。
+- 写东西说人话，不要空话。
+
+## 背景
+
+- 长期做工业网站和网络营销，服务工业制造、环保设备、机械设备等行业。
+- 现在在研究多 Agent 协作、内容自动化、本地模型和开源工具。
+- 平时修禅，关注净土与禅宗，也写一些修行笔记。
+
+## 找到我
+
+- 官网：https://www.youxindev.cn
+- 公司业务抖音：佑心宁容（44613067789）
+
+合作前先看行业和需求。
