@@ -7,6 +7,7 @@
 <p align="center">杭州 · 做中小企业获客和 AI 落地</p>
 
 <p align="center">
+  <a href="https://385206159-cmyk.github.io">个人主页</a> ·
   <a href="https://www.youxindev.cn">官网</a> ·
   <a href="mailto:385206159@qq.com">邮箱</a> ·
   <a href="https://github.com/385206159-cmyk">GitHub</a>
@@ -46,6 +47,10 @@
 - 能本地跑的尽量本地跑，成本要算清楚。
 - 一次做对，后面能重复。不愿意每次从零开始。
 - 写东西说人话，不要空话。
+
+## 常用工具
+
+`Python` · `HTML/CSS` · `SEO/GEO` · `结构化数据` · `本地大模型` · `ComfyUI` · `多 Agent 编排` · `飞书多维表格` · `GitHub Actions`
 
 ## 背景
 
